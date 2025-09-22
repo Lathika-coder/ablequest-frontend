@@ -1,0 +1,48 @@
+:root {
+  --main-dark: #121219;
+  --panel: #1f2430;
+  --muted: #98a0a8;
+  --accent: #6A89A7;
+  --accent-2: #BDDDFC;
+  --white: #ffffff;
+  --success: #22c55e;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: var(--main-dark);
+  color: var(--white);
+  margin: 0;
+  padding: 0;
+}
+
+/* Layout */
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 70px;
+  background: var(--panel);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1rem;
+}
+
+.sidebar nav a {
+  font-size: 1.5rem;
+  margin: 1.5rem 0;
+  color: var(--muted);
+}
+
+.sidebar nav a.active {
+  color: var(--accent-2);
+}
+
+.page-content {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+}

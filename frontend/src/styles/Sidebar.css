@@ -1,0 +1,35 @@
+/* Sidebar */
+.sidebar {
+  width: 70px;
+  background: #ffffff;
+  border-right: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1rem;
+}
+
+/* Navigation Icons */
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem; /* equal spacing between icons */
+  margin-top: 1rem;
+}
+
+.sidebar nav a {
+  font-size: 1.6rem;
+  color: #9ca3af; /* muted gray */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: color 0.2s ease-in-out;
+}
+
+.sidebar nav a:hover {
+  color: #007bff; /* hover blue */
+}
+
+.sidebar nav a.active {
+  color: #007bff; /* active blue */
+}

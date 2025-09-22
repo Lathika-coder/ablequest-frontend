@@ -1,0 +1,11 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, system-ui, Arial, sans-serif;background:linear-gradient(180deg,var(--main-dark),#0b0c10);color:var(--white)}
+.app-content{min-height:calc(100vh - 120px);padding:24px 20px}
+.aq-navbar{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;background:rgba(255,255,255,0.02);border-bottom:1px solid rgba(255,255,255,0.03)}
+.aq-navbar .logo{color:var(--accent);font-weight:700;font-size:1.2rem}
+.nav-center{display:flex;gap:14px}
+.nav-center a{color:var(--white);text-decoration:none;padding:8px;border-radius:8px}
+.nav-right{display:flex;gap:10px;align-items:center}
+.login-btn{background:var(--accent);color:#07101a;padding:8px 12px;border-radius:8px}
+.link-btn{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--white);padding:8px 10px;border-radius:8px}
+.aq-footer{padding:18px 20px;background:rgba(255,255,255,0.02);border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between}

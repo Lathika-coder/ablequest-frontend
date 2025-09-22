@@ -1,0 +1,521 @@
+/* ===== Layout Base ===== */
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f9f9f9;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  width: 70px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar-icon {
+  font-size: 22px;
+  color: #555;
+  margin: 18px 0;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.sidebar-icon.active,
+.sidebar-icon:hover {
+  color: #007bff;
+}
+
+/* ===== Main Content ===== */
+.main {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+.page-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+/* ===== Card Styles ===== */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* ===== Assistant Buttons ===== */
+.assistant-btn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+  background: #007bff;
+  color: #fff;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.assistant-btn:hover {
+  background: #0056b3;
+}
+
+/* ===== Dashboard Layout ===== */
+.dashboard-layout {
+  display: flex;
+}
+
+.dashboard-container {
+  margin-left: 240px; /* leave space for sidebar */
+  padding: 20px;
+  flex: 1;
+}
+
+.dashboard-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-align: center; /* centered */
+}
+
+.dashboard-card {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ===== Stats (Dashboard) ===== */
+.stats-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  flex: 1;
+  min-width: 120px;
+  background: #f3f4f6;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 22px;
+  font-weight: bold;
+  display: block;
+  color: #2563eb; /* Blue tone */
+}
+
+.opportunity-box {
+  background: #f3f4f6;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.opportunity-box h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.notification {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* ===== Explore Jobs Page ===== */
+.explore-container {
+  flex: 1;
+  padding: 30px;
+  background-color: #f9fafb;
+  min-height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.explore-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Search Bar */
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  width: 100%;
+}
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  background: transparent;
+}
+
+.search-icon {
+  font-size: 18px;
+  color: #6b7280;
+}
+
+/* Jobs list layout (ROW-WISE, FIXED WIDTH CARDS) */
+.jobs-list {
+  display: flex;
+  flex-wrap: wrap;          /* allows wrapping to next row */
+  gap: 20px;                /* space between cards */
+  width: 100%;
+}
+
+/* Each Job Card */
+.job-card {
+  flex: 1 1 calc(33.33% - 20px); /* 3 cards per row */
+  max-width: calc(33.33% - 20px);
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.job-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.job-location {
+  font-size: 0.95rem;
+  color: #666;
+  margin-top: 5px;
+}
+
+.job-actions {
+  margin-top: 15px;
+}
+
+.job-actions button {
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 15px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.job-actions button:hover {
+  background-color: #4338ca;
+}
+/* Page container */
+/* ========================= */
+/* ✅ MY DETAILS PAGE STYLES */
+/* ========================= */
+
+.mydetails-page {
+  margin-left: 245px;
+  background-color:white; /* dark background like your theme */
+  color: black;
+  min-height: 100vh;
+  padding: 48px 38px;
+  width: 85%;
+  box-sizing: border-box;
+}
+
+.mydetails-wrapper {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.mydetails-title {
+  font-family: "Segoe UI", system-ui, -apple-system, "Poppins", "Inter", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  margin: 6px 0 32px;
+  color: black;
+  text-align: left;
+  letter-spacing: -0.5px;
+}
+
+/* Cards container */
+.mydetails-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Single card */
+.mydetails-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  background: white;
+  border-radius: 18px;
+  padding: 26px 28px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.55);
+  transition: transform 180ms ease, background 180ms ease;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Hover / focus */
+.mydetails-card:hover,
+.mydetails-card:focus-within {
+  transform: translateY(-4px);
+  background: white;
+}
+
+/* Left content */
+.mydetails-card-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* Field name */
+.mydetails-card-heading {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color:black;
+}
+
+/* User value */
+.mydetails-card-value {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: black;
+  letter-spacing: 0.2px;
+}
+
+/* Optional description */
+.mydetails-card-desc {
+  margin: 0;
+  font-size: 15px;
+  color: #9ca3af;
+  line-height: 1.45;
+  max-width: 720px;
+}
+
+/* Icon area */
+.mydetails-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  background: #2a2f35;
+  color: #ffffff;
+  font-size: 28px;
+  flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .mydetails-title {
+    font-size: 22px;
+    margin-bottom: 22px;
+  }
+  .mydetails-card {
+    padding: 20px;
+  }
+  .mydetails-card-icon {
+    width: 56px;
+    height: 56px;
+    font-size: 24px;
+  }
+  .mydetails-card-value { font-size: 16px; }
+  .mydetails-card-desc { font-size: 14px; }
+}
+
+@media (max-width: 520px) {
+  .mydetails-page { padding: 28px 16px; }
+  .mydetails-title { font-size: 20px; }
+  .mydetails-card {
+    padding: 18px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .mydetails-card-icon { align-self: flex-end; }
+}
+
+/* ===== Need Help Page (Dark Theme) ===== */
+.needhelp-page {
+  /* This element sits inside your dashboard-content/outlet area */
+  background-color: white; /* deep dark background like the mock */
+  color: #ffffff;
+  min-height: calc(100vh - 0px);
+  box-sizing: border-box;
+  padding: 48px 28px;
+  width: 100%;
+}
+
+/* wrapper centers the content and limits width */
+.needhelp-wrapper {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+/* Large left-aligned heading like the image */
+.needhelp-title {
+  font-family: "Segoe UI", system-ui, -apple-system, "Poppins", "Inter", sans-serif;
+  font-size: 25px;
+  line-height: 1;
+  font-weight: 700;
+  margin: 6px 0 32px;
+  color: black;
+  letter-spacing: -0.5px;
+  text-align: left;
+}
+
+/* cards container - stacked vertically */
+.needhelp-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* single card appearance */
+.needhelp-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  background: rgba(255, 255, 255, 0.03); /* subtle card fill */
+  border-radius: 18px;
+  padding: 26px 28px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.45);
+  transition: transform 180ms ease, background 180ms ease;
+  border: 1px solid rgba(255,255,255,0.03);
+}
+
+/* hover / focus */
+.needhelp-card:hover,
+.needhelp-card:focus-within {
+  transform: translateY(-4px);
+  background: rgba(255,255,255,0.045);
+}
+
+/* left content inside card */
+.needhelp-card-left {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* card headings */
+.needhelp-card-heading {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: black;
+}
+
+/* big phone/email number text */
+.needhelp-card-number {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: black;
+  letter-spacing: 0.2px;
+}
+
+/* email line */
+.needhelp-card-email {
+  margin: 0;
+  font-size: 20px;
+  color: black;
+}
+
+/* description (assisted login) */
+.needhelp-card-desc {
+  margin: 0;
+  font-size: 18px;
+  color: black;
+  line-height: 1.45;
+  max-width: 720px;
+}
+
+/* icon at right (large) */
+.needhelp-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 68px;
+  height: 68px;
+  border-radius: 12px;
+  color: black;
+  background: rgba(255,255,255,0.03);
+  font-size: 30px;
+  flex-shrink: 0;
+}
+
+/* emphasize first card phone text slightly bigger on large screens */
+.needhelp-cards > .needhelp-card:first-child .needhelp-card-number {
+  font-size: 32px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .needhelp-title {
+    font-size: 42px;
+    margin-bottom: 22px;
+  }
+  .needhelp-card {
+    padding: 20px;
+  }
+  .needhelp-card-icon {
+    width: 56px;
+    height: 56px;
+    font-size: 26px;
+  }
+  .needhelp-card-number { font-size: 26px; }
+  .needhelp-card-email { font-size: 18px; }
+  .needhelp-card-desc { font-size: 16px; }
+}
+
+@media (max-width: 520px) {
+  .needhelp-page { padding: 28px 16px; }
+  .needhelp-title { font-size: 32px; }
+  .needhelp-card {
+    padding: 18px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .needhelp-card-icon { align-self: flex-end; }
+}

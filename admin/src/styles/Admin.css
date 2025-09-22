@@ -1,0 +1,148 @@
+/* ===================== ADMIN DASHBOARD ===================== */
+.admin-container {
+  padding: 30px;
+  background: #fff;
+  color: black;
+  min-height: 100vh;
+}
+
+.admin-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.admin-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.admin-tabs button {
+  padding: 10px 15px;
+  background: #eee;
+  border: none;
+  color: #333;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.admin-tabs button.active,
+.admin-tabs button:hover {
+  background: #007bff;
+  color: #fff;
+}
+
+.admin-content {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.admin-add-btn {
+  background: #28a745;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.admin-add-btn:hover {
+  background: #218838;
+}
+
+.admin-content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.admin-content li {
+  margin: 10px 0;
+  padding: 8px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+/* Container */
+.admin-login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: white; /* dark background like frontend */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Card */
+.admin-login-card {
+  background:white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+  width: 350px;
+  text-align: center;
+}
+
+/* Title */
+.admin-title {
+  color: black;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Form Inputs */
+.admin-input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #30363d;
+  background: white;
+  color: black;
+  font-size: 0.9rem;
+}
+
+.admin-input:focus {
+  outline: none;
+
+}
+
+/* Button */
+.admin-btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #238636;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-btn:hover {
+  background: #2ea043;
+}
+
+/* Error Message */
+.admin-error {
+  color: #f85149;
+  font-size: 0.85rem;
+  margin-top: 8px;
+}
+.badge {
+  background: red;
+  color: white;
+  border-radius: 50%;
+  padding: 3px 8px;
+  font-size: 12px;
+  margin-left: 5px;
+}
